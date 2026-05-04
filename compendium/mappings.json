@@ -1,0 +1,18 @@
+{
+  "Actor": {
+    "name": "name",
+    "description": "system.description.keeper",
+    "items": {
+      "path": "items",
+      "converter": "fromPack"
+    },
+    "tokenName": {
+      "path": "prototypeToken.name",
+      "converter": "name"
+    }
+  },
+  "Item": {
+    "name": "name",
+    "description": "system.description.value"
+  }
+}

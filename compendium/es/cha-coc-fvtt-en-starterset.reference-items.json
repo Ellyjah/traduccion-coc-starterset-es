@@ -1,0 +1,217 @@
+{
+    "label": "Reference Items",
+    "entries": {
+        "0fxnGn8gWfLolOCR": {
+            "name": "Ciencias (Cualquiera)",
+            "description": "<div class=\"keeper-information\"><p>Capacidad práctica y teórica en una especialidad científica adquirida a partir de algún grado de educación formalizada y de formación, aunque un científico aficionado muy leído también puede ser una posibilidad. La comprensión y el alcance están limitados por la época de juego. Gasta puntos de habilidad para adquirir cualquier Especialización de habilidad, por ejemplo: Astronomía, Biología, Botánica, Química, Criptografía, Geología, Farmacia, Física, Zoología, etc. Cuando un personaje no tiene la especialidad de la disciplina obvia, puede tirar contra una especialidad afín aumentando el nivel de dificultad (o un dado de penalización) a discreción del Guardián.</p></div>"
+        },
+        "0u5hNBmAOis3rzYM": {
+            "name": "Reparaciones mecánicas",
+            "description": "<p><span style=\"font-family: Lusitana\">Reparar una máquina averiada o crear una nueva. Se pueden realizar trabajos básicos de carpintería y fontanería, además de construir objetos (como un sistema de poleas) y reparar artículos (como una bomba de vapor). Se puede utilizar para abrir cerraduras domésticas comunes, pero las cerraduras más complejas requieren la habilidad de Cerrajería.</span></p>"
+        },
+        "2ekLlu1roJspalGS": {
+            "name": "Orientarse",
+            "description": "<div class=\"keeper-information\"><p>Tomar el camino correcto a un destino, ya sea en una ciudad extraña o en la naturaleza salvaje. Leer mapas y juzgar distancias y el terreno.</p></div>"
+        },
+        "4O7AuHBRtye7jCqI": {
+            "name": "Lengua (Propia)",
+            "description": "<p><span style=\"font-family: Lusitana\">La lengua materna de un personaje. Elige el idioma que mejor conozca tu investigador, como por ejemplo el español o el inglés. El valor inicial es igual a la puntuación Normal de EDU del personaje.</span></p>"
+        },
+        "67NZbjxnebF1RrNp": {
+            "name": "Escuchar",
+            "description": "<p><span style=\"font-family: Lusitana\">Interpretar y comprender sonidos, lo que incluye conversaciones oídas al azar, murmullos tras una puerta cerrada y palabras susurradas en una cafetería.</span> Manual</p>"
+        },
+        "7Sw2TPsyn4xGtFUJ": {
+            "name": "Pilotar (Cualquiera)",
+            "description": "<div class=\"keeper-information\"><p>Escoge una especialización, como Barco, Aeronave o Dirigible; por cada tipo se deben pagar puntos de habilidad. Permite el funcionamiento seguro de tales medios de transporte.</p></div>"
+        },
+        "7sfaURd6UjCLtjuU": {
+            "name": "Encanto",
+            "description": "<p><span style=\"font-family: Lusitana\">Adopta muchas formas, como la atracción física, la seducción, los halagos o simplemente la calidez de la personalidad. El Encanto se puede utilizar para obligar a alguien a actuar de cierta manera, pero no de forma totalmente contraria a su comportamiento normal. Esta habilidad se puede enfrentar mediante Encanto o Psicología.</span></p>"
+        },
+        "8AxkTP6A3uWq2lwg": {
+            "name": "De Vermiis Mysteriis",
+            "description": "<p>Folio en letra gótica impreso en Colonia, Alemania, en el mismo año. Suprimido por la Iglesia. Han sobrevivido quince copias. Discute en parte el mundo árabe y las cosas sobrenaturales allí.</p>"
+        },
+        "8zMADViqY81Y0eTN": {
+            "name": "Equitación",
+            "description": "<div class=\"keeper-information\"><p>Se aplica a caballos de silla, burros y mulas, y otorga conocimientos sobre el cuidado básico del animal de montura, el equipo de montar y sobre cómo manejar al corcel a galope o en terrenos difíciles. En caso de que el corcel se encabrite inesperadamente o tropiece, las posibilidades que tiene el jinete de mantenerse montado equivalen a su habilidad de Equitación.</p></div>"
+        },
+        "9YlIznUHzHKSD6Hu": {
+            "name": "Mitos de Cthulhu",
+            "description": "<p><span style=\"font-family: Lusitana\">Refleja la comprensión de los inhumanos Mitos de Cthulhu. No se basa en la acumulación de conocimientos, como ocurre con las habilidades académicas. Representa, más bien, la apertura y sintonización de la mente humana a los Mitos de Cthulhu. Por lo tanto, los puntos de habilidad en los Mitos de Cthulhu se obtienen a partir de encuentros personales con los Mitos (monstruos o conocimientos de libros raros). Los Mitos de Cthulhu son antitéticos a la comprensión humana, y la exposición a ellos socava la cordura humana. Ningún investigador inicial puede destinar puntos a los Mitos de Cthulhu (a menos que se acuerde con el Guardián).</span></p>"
+        },
+        "CEHhc5jnWpdV7SAk": {
+            "name": "Nadar",
+            "description": "<div class=\"keeper-information\"><p>Capacidad para flotar y para desplazarse a través del agua u otro líquido. Tira por Nadar solo en momentos de crisis o de peligro. Fracasar en una tirada forzada de Nadar puede dar como resultado la pérdida de puntos de vida. También puede dar lugar a que la persona sea arrastrada río abajo o que se ahogue parcial o totalmente.</p></div>"
+        },
+        "EWiq0s4qLXFsKJCk": {
+            "name": "Intimidar",
+            "description": "<p><span style=\"font-family: Lusitana\">El uso de amenazas (físicas o psicológicas) para obligar a alguien a actuar o revelar información. Esta habilidad se puede enfrentar mediante Intimidar o Psicología.</span></p>"
+        },
+        "EszkOO00tl5ZMnMm": {
+            "name": "Reparaciones eléctricas",
+            "description": "<p><span style=\"font-family: Lusitana\">Reparar o reconfigurar equipos eléctricos, como el encendido de un automóvil, motores eléctricos, cajas de fusibles y alarmas antirrobo.</span></p>"
+        },
+        "EyNCbTMgu5u3kKlj": {
+            "name": "Antropología",
+            "description": "<p><span style=\"font-family: Lusitana\">Permite identificar y comprender el modo de vida de un individuo (o cultura) a través de la observación.</span></p>"
+        },
+        "GgyKXYSwtTTitrpA": {
+            "name": "Uso de bibliotecas",
+            "description": "<p><span style=\"font-family: Lusitana\">Encontrar un dato, como un libro determinado, un periódico, una referencia en una biblioteca o una colección de documentos (suponiendo que la información esté ahí para ser encontrada). El uso de esta habilidad implica varias horas de búsqueda ininterrumpida.</span></p>"
+        },
+        "GwasUu5ULhxMKkUP": {
+            "name": "Descubrir",
+            "description": "<div class=\"keeper-information\"><p>Hallar una puerta o un compartimento secretos, darse cuenta de un intruso oculto, ver una pista que pasa desapercibida, reconocer un automóvil repintado, percatarse de emboscados, notar un bolsillo abultado, etc. Se trata de una importante habilidad en el arsenal de un investigador. Cuando un investigador esté buscando a un personaje que esté escondido, se utiliza la habilidad de Sigilo del oponente para establecer el nivel de dificultad de la tirada.</p></div>"
+        },
+        "HJpMkrexsQuqCCzD": {
+            "name": "Persuadir",
+            "description": "<div class=\"keeper-information\"><p>Convencer a una persona sobre una idea particular, concepto o creencia a través de la argumentación razonada, el debate y la discusión. La persuasión puede emplearse sin necesidad de ceñirse a la verdad. La aplicación con éxito de Persuadir requiere tiempo: al menos media hora. Si quieres persuadir a alguien rápidamente, usa Charlatanería. Esta habilidad se puede enfrentar mediante Persuadir o Psicología.ok</p></div>"
+        },
+        "JUvHmRDi9sdy3hJE": {
+            "name": "Trepar",
+            "description": "<p><span style=\"font-family: Lusitana\">Permite escalar árboles, muros y otras superficies verticales con o sin cuerdas y equipo de escalada.</span></p>"
+        },
+        "KraVb63P1oYCZLFN": {
+            "name": "Tasación",
+            "description": "<p><span style=\"font-family: Lusitana\">Estimar el valor de un artículo en particular, incluyendo la calidad, el material utilizado y la mano de obra.</span></p>"
+        },
+        "N9LCXwUeqYz6ojbX": {
+            "name": "Arte/Artesanía (Actuar)",
+            "description": "<p><span style=\"font-family: Lusitana\">La capacidad en esta habilidad permite la creación, fabricación o reparación de un objeto, que puede ser artístico (como pintar o cantar) o artesanal (como carpintería o cocina). Elige una especialización adecuada y escríbela en el espacio provisto en la hoja.</span></p>"
+        },
+        "QzIoxm35CxhFzwzY": {
+            "name": "Saltar",
+            "description": "<p><span style=\"font-family: Lusitana\">Se puede utilizar para reducir a la mitad el daño por caída. Un salto es igual a la altura de la persona (el doble si se coge carrerilla); las distancias mayores pueden requerir un mayor nivel de dificultad en la tirada.</span></p>"
+        },
+        "SuId0bFTgzMgqQAm": {
+            "name": "Ocultismo",
+            "description": "<div class=\"keeper-information\"><p>Reconocer los elementos, palabras y conceptos relacionados con el ocultismo, así como las tradiciones folclóricas; también permite identificar los grimorios de magia y los códigos ocultos. Recordar los conocimientos místicos secretos aprendidos en libros, enseñanzas o experiencias.</p></div>"
+        },
+        "T7S8Ed122SBgjywl": {
+            "name": "Arma corta",
+            "description": ""
+        },
+        "TtKSCVK2PVTuSJrx": {
+            "name": "Juego de manos",
+            "description": "<div class=\"keeper-information\"><p>Permite tapar, ocultar o enmascarar visualmente un objeto u objetos, quizás con escombros, un trozo de tela u otros materiales que promuevan la ilusión. Asimismo, se usa para la destreza fina y la manipulación de objetos.</p></div>"
+        },
+        "Uwymk6JrVMxhZVOa": {
+            "name": "Derecho",
+            "description": "<p><span style=\"font-family: Lusitana\">Representa la posibilidad de conocer la legislación pertinente, los precedentes, las maniobras legales o los procedimientos judiciales. Ayuda a la hora de tratar con la policía, los abogados y los tribunales.</span></p>"
+        },
+        "WNQnMkvQh2x2nyQq": {
+            "name": "Supervivencia (Cualquiera)",
+            "description": "<div class=\"keeper-information\"><p>Experiencia requerida para sobrevivir en entornos extremos, como en condiciones desérticas o árticas, así como en el mar o en un terreno salvaje. Lleva inherente el conocimiento de la caza, de cómo construir refugios, los peligros (como la evitación de las plantas venenosas), etc. Gasta puntos de habilidad para adquirir cualquier especialización de habilidad, escogiendo el tipo de entorno entre Naturaleza salvaje, Ártico, Desierto, Mar, etc. Cuando un personaje no posee la especialidad de supervivencia obvia, puede tirar contra una especialidad afín aumentando el nivel de dificultad (o un dado de penalización) a discreción del Guardián.</p></div>"
+        },
+        "X3uH8MEOZzRRWkC2": {
+            "name": "Cuchillo pequeño",
+            "description": ""
+        },
+        "YrtBu7JOeYS3Gflj": {
+            "name": "Bate de béisbol",
+            "description": ""
+        },
+        "Z6SlwR36X1GSasD8": {
+            "name": "Sigilo",
+            "description": "<div class=\"keeper-information\"><p>Para intentar evitar ser detectado, moviéndose sigilosamente y escondiéndose sin alertar a los que podrían oír o ver.</p></div>"
+        },
+        "ZGVaAaZUd0JGCp6q": {
+            "name": "Psicología",
+            "description": "<div class=\"keeper-information\"><p>Percepción, común a todos los humanos, para formarse una idea sobre los motivos y el carácter de otra persona, y detectar si una persona miente. El Guardián puede elegir hacer tiradas ocultas de la habilidad de Psicología en nombre del jugador, anunciando solo la información, verdadera o falsa, que el usuario haya obtenido al emplearla.</p></div>"
+        },
+        "dJXmQSBo9xN2xGBV": {
+            "name": "Primeros auxilios",
+            "description": "<p><span style=\"font-family: Lusitana\">Atención médica de emergencia, no se puede usar para tratar enfermedades (donde se requiere la habilidad de Medicina). Para ser efectivo, los Primeros auxilios deben administrarse en el plazo de una hora tras sufrir la herida, en cuyo caso otorga 1 punto de vida y puede reanimar a una persona inconsciente.</span></p>"
+        },
+        "dQ857f8iZso77fe5": {
+            "name": "Combate (Lanzar)",
+            "description": "<div class=\"keeper-information\"><p>Golpear un objetivo con un objeto. Un objeto que quepa en la palma de la mano puede arrojarse a una distancia igual a su FUE dividida entre 5 en metros. Si la tirada de Lanzar falla, el objeto aterriza a una distancia aleatoria del objetivo, determinada por el Guardián. Usa esta habilidad en el combate a la hora de lanzar rocas, lanzas, granadas o bumeranes.</p></div>"
+        },
+        "dwWLSGU9z9nfxiUH": {
+            "name": "Escopeta",
+            "description": ""
+        },
+        "eSqdh38k3Ij2KwwL": {
+            "name": "Conducir automóvil",
+            "description": "<p><span style=\"font-family: Lusitana\">Conducir un coche o una furgoneta ligera, realizar maniobras ordinarias y hacer frente a problemas rutinarios del vehículo. Si el investigador quiere despistar a un perseguidor o seguir a alguien de cerca, sería apropiado hacer una tirada de Conducir automóvil.</span></p>"
+        },
+        "fttCDuhRvwCHSETq": {
+            "name": "Disfrazarse",
+            "description": "<p><span style=\"font-family: Lusitana\">Se usa siempre que se desee parecer otra persona distinta a quien se es.</span></p>"
+        },
+        "gUbjGWeV5XQ0lelf": {
+            "name": "Contabilidad",
+            "description": "<p><span style=\"font-family: Lusitana\">Comprensión de los procedimientos contables; revela el funcionamiento financiero de una empresa o persona.</span></p>"
+        },
+        "htZ83RjXtenpswJf": {
+            "name": "Charlatanería",
+            "description": "<p><span style=\"font-family: Lusitana\">Se limita específicamente a las tretas verbales, el engaño y las maniobras de distracción, como engatusar a un portero para que te deje entrar en un club, conseguir que alguien firme un formulario que no ha leído, hacer que un policía mire hacia otro lado, y cosas por el estilo. Esta habilidad se puede enfrentar mediante Charlatanería o Psicología.</span></p>"
+        },
+        "jIIapOK7vkpJiY5n": {
+            "name": "Historia",
+            "description": "<p><span style=\"font-family: Lusitana\">Recordar un detalle o evento histórico, la importancia de un país, ciudad, región o persona, según sea pertinente.</span></p>"
+        },
+        "kk5F0mtTL1vCKzIA": {
+            "name": "Combate (Cualquiera)",
+            "description": "<p><span style=\"font-family: Lusitana\">La habilidad de un personaje en el combate cuerpo a cuerpo. Puedes gastar puntos de habilidad para comprar cualquier especialización de habilidad, entre Pelea (incluye cuchillos y garrotes, así como puñetazos y artes marciales), Espada, Hacha, Lanza o Látigo.</span></p>"
+        },
+        "kkhdc06zFfvjKtOK": {
+            "name": "Lengua (Cualquiera)",
+            "description": "<p><span style=\"font-family: Lusitana\">Al elegir esta habilidad, se debe especificar y anotar la lengua exacta junto a la habilidad. Un individuo puede conocer un número indefinido de idiomas, pero debe pagar por cada uno de ellos con puntos de habilidad. La habilidad representa las posibilidades que tiene el investigador de entender, hablar, leer y escribir en un idioma distinto al suyo.</span></p>"
+        },
+        "l8mKn90XahjI2MP8": {
+            "name": "Posición social",
+            "description": "<p>El Nivel de crédito o Posición social de un personaje es un indicador de su riqueza y clase. Cuantos más puntos se gasten en Posición social, más rico será el personaje. Dependiendo de cuántos puntos de habilidad de ocupación asignes a esta habilidad, tu investigador será:</p><ul><li><p>Posición social 0: sin un céntimo, viviendo en la calle.</p></li><li><p>Posición social 1-9: pobre, posee el mínimo indispensable.</p></li><li><p>Posición social 10-49: promedio, un nivel de confort razonable.</p></li><li><p>Posición social 50-89: adinerado, cierto grado de lujo.</p></li><li><p>Posición social 90-98: rico, gran riqueza y lujo.</p></li><li><p>Posición social 99: súper rico, el dinero no es problema.</p></li></ul><p><em>Ejemplo: Brian eligió una Posición social del 40% para su soldado, lo que significa que tiene unos ingresos medios.</em></p>"
+        },
+        "m8Bveom0A1bJBEuV": {
+            "name": "Machete",
+            "description": ""
+        },
+        "mqbcf7du8tuPtApA": {
+            "name": "Fusil",
+            "description": ""
+        },
+        "qi7OyuDrFofvKRxC": {
+            "name": "Ciencias de la naturaleza",
+            "description": "<div class=\"keeper-information\"><p>Representa los conocimientos tradicionales (no científicos) y la observación personal de granjeros, pescadores, aficionados inspirados y aficionados. Permite identificar las especies vegetales y animales, los hábitos y los hábitats de una manera general, así como identificar huellas, rastros y llamadas de animales o pájaros.</p></div>"
+        },
+        "r6aKjLS4W9fJerhc": {
+            "name": "Psicoanálisis",
+            "description": "<p>Hace referencia al abanico de las terapias emocionales. El psicoanálisis puede devolver puntos de Cordura a un investigador paciente: una vez por mes del juego, para conocer el progreso de la terapia, haz una tirada de [[/r 1D100]] contra la habilidad de Psicoanálisis del analista o doctor. Si la tirada tiene éxito, el paciente recupera [[/r 1D3]] puntos de Cordura. Si la tirada falla, no se añaden puntos. Si se pifia en la tirada, entonces el paciente pierde 1D6 puntos de Cordura, y el tratamiento por parte de ese analista concluye. En el juego, el psicoanálisis por sí solo no acelera la recuperación de la locura indefinida, que requiere [[/r 1D6]] meses de atención institucional (o similar), de la cual la psicoterapia puede formar parte. El uso con éxito de esta habilidad puede permitir a un personaje afrontar el objeto de una fobia o manía durante un breve período de tiempo, o ver los delirios por lo que son.</p>"
+        },
+        "rgVWiwEYya6FoUlr": {
+            "name": "Maquinaria pesada",
+            "description": "<div class=\"keeper-information\"><p>Requerida para conducir y manejar un tren, máquina de vapor, excavadora u otra máquina terrestre a gran escala.</p></div>"
+        },
+        "sQ9KYyO3IXUxvyKz": {
+            "name": "Arqueología",
+            "description": "<p><span style=\"font-family: Lusitana\">Permite fechar e identificar artefactos de culturas pasadas, así como detectar falsificaciones.</span></p>"
+        },
+        "tSuKFqQ6g2OtIJf0": {
+            "name": "Armas de fuego (Cualquiera)",
+            "description": "<p><span style=\"font-family: Lusitana\">Abarca todo tipo de armas de fuego, además de arcos y ballestas. Puedes gastar puntos de habilidad para comprar cualquier especialización de habilidad entre Arma corta, Fusil/Escopeta, Arco o Ballesta.</span></p>"
+        },
+        "tyBtQ9Gm4bY7nPGp": {
+            "name": "Rastrear",
+            "description": "<div class=\"keeper-information\"><p>Seguir a una persona, un vehículo o un animal por la tierra y a través de las plantas. Los factores tales como el tiempo transcurrido desde que se hicieron los rastros, la lluvia y el tipo de terreno que se cubrió pueden afectar al nivel de dificultad de la tirada.</p></div>"
+        },
+        "vYxeJIMPLmXdINbC": {
+            "name": "Cerrajería",
+            "description": "<p><span style=\"font-family: Lusitana\">Abrir las puertas de un coche, puentear el encendido, forzar las ventanas de una biblioteca, averiguar cómo funcionan las cajas chinas y penetrar en sistemas de alarma ordinarios. Puede reparar cerraduras, hacer llaves o abrir candados con ayuda de llaves maestras, ganzúas u otras herramientas.</span></p>"
+        },
+        "wqzDr4ydhcaVws3F": {
+            "name": "Medicina",
+            "description": "<div class=\"keeper-information\"><p>Diagnosticar y tratar accidentes, lesiones, enfermedades, envenenamientos, etc. El tratamiento dura un mínimo de una hora y se puede realizar en cualquier momento tras sufrir el daño, pero si no se lleva a cabo el mismo día, aumenta el nivel de dificultad (véase @UUID[Compendium.cha-coc-fvtt-en-starterset.reference-documents.JournalEntry.AHIMR35BvZP0BnTv.JournalEntryPage.Srlo9meORpGeN2Qs#skill-rolls-and-difficulty-levels]{Tiradas de habilidad y niveles de dificultad}) de la tirada (requiriendo un éxito Difícil). Una persona tratada con éxito con Medicina recupera 1D3 puntos de vida (además de los Primeros auxilios que haya recibido), excepto en el caso de un personaje agonizante, que inicialmente debe recibir con éxito los Primeros auxilios para estabilizarse antes de poder realizar una tirada de Medicina.</p></div>"
+        },
+        "xnlFsTXxpY0MAkQn": {
+            "name": "Esquivar",
+            "description": "<p><span style=\"font-family: Lusitana\">Permite a un investigador evadir instintivamente golpes, proyectiles arrojados y cosas similares. Un personaje puede intentar usar Esquivar un número ilimitado de veces en una ronda de combate (pero solo una vez por ataque). Si un ataque se puede ver, un personaje puede intentar esquivarlo, por lo que es imposible esquivar balas porque no se pueden ver cuando están en movimiento; lo mejor que un personaje puede hacer es tomar una acción evasiva que lo haga más difícil de alcanzar. Determina el valor inicial de Esquivar reduciendo a la mitad el valor Normal de DES del personaje.</span></p>"
+        },
+        "ywD5JJnJbUcquIhu": {
+            "name": "Garrote pequeño",
+            "description": ""
+        }
+    }
+}
