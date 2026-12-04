@@ -129,120 +129,91 @@
             },
             "actors": {
                 "HECv7W7ivU39YOyW": {
-                    "name": "Jessie Williams",
-                    "description": ""
+                    "name": "Jessie Williams"
                 },
                 "YDVKfGsdHbU0XwFc": {
-                    "name": "Lois Russo",
-                    "description": ""
+                    "name": "Lois Russo"
                 },
                 "F3hdoIxFKx68Um36": {
-                    "name": "Keiko Cain",
-                    "description": ""
+                    "name": "Keiko Cain"
                 },
                 "fb1ZDlOGLV6yJjax": {
-                    "name": "Nevada Jones",
-                    "description": ""
+                    "name": "Nevada Jones"
                 },
                 "yAFcoypYUN63i7o3": {
-                    "name": "Wentworth Avebury",
-                    "description": ""
+                    "name": "Wentworth Avebury"
                 },
                 "y1kKyB5HlMFVwPLS": {
-                    "name": "Mafioso Fergie",
-                    "description": ""
+                    "name": "Mafioso Fergie"
                 },
                 "1I4rAlUzU1Vn4FkM": {
-                    "name": "Mafioso Fraggle",
-                    "description": ""
+                    "name": "Mafioso Fraggle"
                 },
                 "PMrNIY9a9gQP5iU1": {
-                    "name": "Mafioso Jennifer",
-                    "description": ""
+                    "name": "Mafioso Jennifer"
                 },
                 "QDQa6RtE1qhKxCEq": {
-                    "name": "Mafioso John",
-                    "description": ""
+                    "name": "Mafioso John"
                 },
                 "IvdwGAFzGMaJKDFy": {
-                    "name": "Mafioso Matt",
-                    "description": ""
+                    "name": "Mafioso Matt"
                 },
                 "76SqXNS7jBEXvNoS": {
-                    "name": "Mafioso Reggie",
-                    "description": ""
+                    "name": "Mafioso Reggie"
                 },
                 "atfHtvJMC7CWEeVw": {
-                    "name": "Policía Fergie",
-                    "description": ""
+                    "name": "Policía Fergie"
                 },
                 "SJ7rma3PgPdoQgHG": {
-                    "name": "Policía Fraggle",
-                    "description": ""
+                    "name": "Policía Fraggle"
                 },
                 "uBk7NFxsRGXDguKq": {
-                    "name": "Policía Jennifer",
-                    "description": ""
+                    "name": "Policía Jennifer"
                 },
                 "STKnqtrQCc2dRAwG": {
-                    "name": "Policía John",
-                    "description": ""
+                    "name": "Policía John"
                 },
                 "HeK8J04XgNtQhH7k": {
-                    "name": "Policía Matt",
-                    "description": ""
+                    "name": "Policía Matt"
                 },
                 "jwmiZ1WDQA9kzzMZ": {
-                    "name": "Policía Reggie",
-                    "description": ""
+                    "name": "Policía Reggie"
                 },
                 "7ZzuLrhaygQXIHin": {
-                    "name": "Residente Fergie",
-                    "description": ""
+                    "name": "Residente Fergie"
                 },
                 "l8veKKaaVEmZKEpD": {
-                    "name": "Residente Fraggle",
-                    "description": ""
+                    "name": "Residente Fraggle"
                 },
                 "FbGfbYTS0LHGAy6W": {
-                    "name": "Residente Jennifer",
-                    "description": ""
+                    "name": "Residente Jennifer"
                 },
                 "lDZ1KrgzK2opuucl": {
-                    "name": "Residente John",
-                    "description": ""
+                    "name": "Residente John"
                 },
                 "jJ2wg77pytC5cfWW": {
-                    "name": "Residente Matt",
-                    "description": ""
+                    "name": "Residente Matt"
                 },
                 "uNKnjH2SxsEVUAyx": {
-                    "name": "Residente Reggie",
-                    "description": ""
+                    "name": "Residente Reggie"
                 },
                 "HVwgE8qEhtqroXQy": {
-                    "name": "Zombi Alex",
-                    "description": ""
+                    "name": "Zombi Alex"
                 },
                 "7Oem5XnpejfQz5iZ": {
-                    "name": "Zombi Donye",
-                    "description": ""
+                    "name": "Zombi Donye"
                 },
                 "68D0Ds1EXYUkwKkb": {
-                    "name": "Zombi Jordan",
-                    "description": ""
+                    "name": "Zombi Jordan"
                 },
                 "VlFtROXSdVdbLtic": {
-                    "name": "Zombi Nick",
-                    "description": ""
+                    "name": "Zombi Nick"
                 },
                 "XYEDc5apO2Qf6FSR": {
-                    "name": "Zombi Solomon",
-                    "description": ""
+                    "name": "Zombi Solomon"
                 },
                 "Fv093ok2dyqQygq7": {
-                    "name": "Zombi Spencer",
-                    "description": ""
+                    "name": "Zombi Spencer"
                 }
             },
             "macros": {
@@ -816,48 +787,37 @@
             },
             "actors": {
                 "HcHdI2PCZRfuJ0Nh": {
-                    "name": "Archie «el Jefe» Bonato",
-                    "description": ""
+                    "name": "Archie «el Jefe» Bonato"
                 },
                 "kDtB0Y9gWerKAqv7": {
-                    "name": "Charlie Johnson",
-                    "description": ""
+                    "name": "Charlie Johnson"
                 },
                 "r8ZJV5tM4oVfNx7S": {
-                    "name": "Joey Larson",
-                    "description": ""
+                    "name": "Joey Larson"
                 },
                 "mzAImQKdvgETObhZ": {
-                    "name": "Leroy Turner",
-                    "description": ""
+                    "name": "Leroy Turner"
                 },
                 "BJeq1qsZkIe27gAF": {
-                    "name": "Roger Daniels",
-                    "description": ""
+                    "name": "Roger Daniels"
                 },
                 "DT3Bk7tHKvu7hMuH": {
-                    "name": "Freddie Fayette zombi",
-                    "description": ""
+                    "name": "Freddie Fayette zombi"
                 },
                 "Q3iPxxRH1y5AI9ri": {
-                    "name": "Joey Larson zombi",
-                    "description": ""
+                    "name": "Joey Larson zombi"
                 },
                 "e4e1pIIAewVOARHc": {
-                    "name": "Leroy Turner zombi",
-                    "description": ""
+                    "name": "Leroy Turner zombi"
                 },
                 "As2dUf2LqDQww71o": {
-                    "name": "Pete Manusco zombi",
-                    "description": ""
+                    "name": "Pete Manusco zombi"
                 },
                 "jqZC2MzXvEgCZZOq": {
-                    "name": "Mafioso James",
-                    "description": ""
+                    "name": "Mafioso James"
                 },
                 "iJnvfTMwZjVm7ELr": {
-                    "name": "Mafioso Simon",
-                    "description": ""
+                    "name": "Mafioso Simon"
                 }
             },
             "scenes": {
@@ -1214,12 +1174,10 @@
             },
             "actors": {
                 "QBeDoAuXhIQvgSVm": {
-                    "name": "Douglas Kimball",
-                    "description": ""
+                    "name": "Douglas Kimball"
                 },
                 "eQFStbBRJxWsO8tB": {
-                    "name": "Melodias Jefferson",
-                    "description": ""
+                    "name": "Melodias Jefferson"
                 }
             },
             "scenes": {
@@ -3245,36 +3203,28 @@
             },
             "actors": {
                 "JNgKzrfLGKzp6bBg": {
-                    "name": "Robert «Red Jake» Baker",
-                    "description": ""
+                    "name": "Robert «Red Jake» Baker"
                 },
                 "1ZvcG6zuxTv5sbyc": {
-                    "name": "El morador del ático",
-                    "description": ""
+                    "name": "El morador del ático"
                 },
                 "n6rExiG0WS2kMpsS": {
-                    "name": "Oso pardo zombi",
-                    "description": ""
+                    "name": "Oso pardo zombi"
                 },
                 "HR9sp2vFcJ4mtxb7": {
-                    "name": "Mapache zombi",
-                    "description": ""
+                    "name": "Mapache zombi"
                 },
                 "90YkPuyyf4Xd7Mqo": {
-                    "name": "Maggie McPhirter zombi",
-                    "description": ""
+                    "name": "Maggie McPhirter zombi"
                 },
                 "fLYo6s4gncsWSH0u": {
-                    "name": "Red Jake zombi",
-                    "description": ""
+                    "name": "Red Jake zombi"
                 },
                 "KM38vuMjgyUQFzfZ": {
-                    "name": "Bertrand Merriweather",
-                    "description": ""
+                    "name": "Bertrand Merriweather"
                 },
                 "f2VD1cAjaxLrEF1u": {
-                    "name": "Rupert Merriweather",
-                    "description": ""
+                    "name": "Rupert Merriweather"
                 }
             },
             "scenes": {

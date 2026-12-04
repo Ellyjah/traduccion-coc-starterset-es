@@ -5,46 +5,102 @@
       "name": "Manías de ejemplo",
       "description": "",
       "results": {
-        "ZxO5XuyWUyHPOgkc": "Amabilidad patológica (agatomanía)",
-        "rmy6eBEoZgSDkf5l": "Obsesión con el dolor (algomanía)",
-        "kVzkTI9hOtSFHZsq": "Compulsión por robar libros (bibliocleptomanía)",
-        "e1XRTjZPnb8JRvAZ": "Obsesión por ver que se haga justicia (dicomanía)",
-        "3W3XJh73DtQYIh7K": "Compulsión incontrolable a reír (geliomanía)",
-        "bSYYkfI57XXD7uIs": "Compulsión irracional a gritar (clazomanía)",
-        "j8fxBdbrzJIpwhs0": "Compulsión irracional por robar (cleptomanía)",
-        "AijxLEwHos7ZTg4b": "Delirio de sufrir una enfermedad imaginaria (nosomanía)",
-        "2mGEASEws98yRXCn": "Compulsión irracional por mentir (pseudomanía)",
-        "amtGJmIsZKCDje6I": "Alegría irracional (amenomanía)"
+        "ZxO5XuyWUyHPOgkc": {
+          "description": "Amabilidad patológica (agatomanía)"
+        },
+        "rmy6eBEoZgSDkf5l": {
+          "description": "Obsesión con el dolor (algomanía)"
+        },
+        "kVzkTI9hOtSFHZsq": {
+          "description": "Compulsión por robar libros (bibliocleptomanía)"
+        },
+        "e1XRTjZPnb8JRvAZ": {
+          "description": "Obsesión por ver que se haga justicia (dicomanía)"
+        },
+        "3W3XJh73DtQYIh7K": {
+          "description": "Compulsión incontrolable a reír (geliomanía)"
+        },
+        "bSYYkfI57XXD7uIs": {
+          "description": "Compulsión irracional a gritar (clazomanía)"
+        },
+        "j8fxBdbrzJIpwhs0": {
+          "description": "Compulsión irracional por robar (cleptomanía)"
+        },
+        "AijxLEwHos7ZTg4b": {
+          "description": "Delirio de sufrir una enfermedad imaginaria (nosomanía)"
+        },
+        "2mGEASEws98yRXCn": {
+          "description": "Compulsión irracional por mentir (pseudomanía)"
+        },
+        "amtGJmIsZKCDje6I": {
+          "description": "Alegría irracional (amenomanía)"
+        }
       }
     },
     "WtXT92wxNvHu2YuK": {
       "name": "Arrebatos de locura",
       "description": "<p>Consulta @UUID[Compendium.cha-coc-fvtt-en-starterset.reference-documents.JournalEntry.AHIMR35BvZP0BnTv.JournalEntryPage.jINoaQPAS7UuKWSI]{Tabla de Arrebatos de locura / Resumen de locura} para más detalles</p>",
       "results": {
-        "wGrqo6Y42ftzUWZ8": "Amnesia: el investigador no recuerda los acontecimientos que han tenido lugar desde la última vez que estuvo en un lugar seguro. Por ejemplo, para él, en un momento estaba desayunando y al siguiente se enfrenta a un monstruo. Esto dura [[1D10]] asaltos.",
-        "haTLdM37VA2CFxqW": "Incapacidad psicosomática: el investigador sufre ceguera, sordera o la pérdida del uso de una o varias extremidades por causas psicosomáticas durante [[1D10]] asaltos.",
-        "L7ho7KFMQdgjNjrH": "Violencia: una niebla roja desciende sobre el investigador y estalla en una oleada de violencia y destrucción incontroladas dirigidas contra su entorno, aliados o enemigos por igual durante [[1D10]] asaltos.",
-        "Sk5rPUFaLU5oFHuk": "Paranoia: el investigador sufre una paranoia intensa durante [[1D10]] asaltos; todo el mundo va a por él; no se puede confiar en nadie; le están espiando; alguien le ha traicionado; lo que está viendo es un truco.",
-        "a6kikldeusKkpZ7P": "Persona significativa: revisa la entrada de trasfondo del investigador para Personas significativas. El investigador confunde a otra persona presente en la escena con su Persona significativa. Ten en cuenta la naturaleza de la relación; el investigador actúa en consecuencia. Esto dura [[1D10]] asaltos.",
-        "xoDWBOj7GGdHGPgK": "Desmayo: el investigador se desmaya. Se recupera tras [[1D10]] asaltos.",
-        "jBsJUNK8lWnbkh9l": "Huir en pánico: el investigador se ve obligado a alejarse todo lo posible por los medios disponibles, incluso si eso significa coger el único vehículo y dejar a los demás atrás. Huye durante [[1D10]] asaltos.",
-        "usMJiun0m13sGvnY": "Histeria física o estallido emocional: el investigador queda incapacitado por reír, llorar, gritar, etc. durante [[1D10]] asaltos."
+        "wGrqo6Y42ftzUWZ8": {
+          "description": "Amnesia: el investigador no recuerda los acontecimientos que han tenido lugar desde la última vez que estuvo en un lugar seguro. Por ejemplo, para él, en un momento estaba desayunando y al siguiente se enfrenta a un monstruo. Esto dura [[1D10]] asaltos."
+        },
+        "haTLdM37VA2CFxqW": {
+          "description": "Incapacidad psicosomática: el investigador sufre ceguera, sordera o la pérdida del uso de una o varias extremidades por causas psicosomáticas durante [[1D10]] asaltos."
+        },
+        "L7ho7KFMQdgjNjrH": {
+          "description": "Violencia: una niebla roja desciende sobre el investigador y estalla en una oleada de violencia y destrucción incontroladas dirigidas contra su entorno, aliados o enemigos por igual durante [[1D10]] asaltos."
+        },
+        "Sk5rPUFaLU5oFHuk": {
+          "description": "Paranoia: el investigador sufre una paranoia intensa durante [[1D10]] asaltos; todo el mundo va a por él; no se puede confiar en nadie; le están espiando; alguien le ha traicionado; lo que está viendo es un truco."
+        },
+        "a6kikldeusKkpZ7P": {
+          "description": "Persona significativa: revisa la entrada de trasfondo del investigador para Personas significativas. El investigador confunde a otra persona presente en la escena con su Persona significativa. Ten en cuenta la naturaleza de la relación; el investigador actúa en consecuencia. Esto dura [[1D10]] asaltos."
+        },
+        "xoDWBOj7GGdHGPgK": {
+          "description": "Desmayo: el investigador se desmaya. Se recupera tras [[1D10]] asaltos."
+        },
+        "jBsJUNK8lWnbkh9l": {
+          "description": "Huir en pánico: el investigador se ve obligado a alejarse todo lo posible por los medios disponibles, incluso si eso significa coger el único vehículo y dejar a los demás atrás. Huye durante [[1D10]] asaltos."
+        },
+        "usMJiun0m13sGvnY": {
+          "description": "Histeria física o estallido emocional: el investigador queda incapacitado por reír, llorar, gritar, etc. durante [[1D10]] asaltos."
+        }
       }
     },
     "XRfWPd3ObvZcK1OJ": {
       "name": "Fobias de ejemplo",
       "description": "",
       "results": {
-        "IhNCLYWsFnrMDIbT": "Miedo a las alturas (acrofobia)",
-        "1AgswiBL9kddlcK2": "Miedo a las arañas (aracnofobia)",
-        "aTXbrtHqrIjuCNsF": "Miedo a los libros (bibliofobia)",
-        "UEkOirZG3gpGUDWZ": "Miedo a los espejos (eisoptrofobia)",
-        "cU7rmwFjeeAfp2QA": "Miedo a la sangre (hematofobia)",
-        "D6lKdGjUZkgFGhVa": "Miedo a las cosas muertas (necrofobia)",
-        "zjEFC9JUzWVqRTI5": "Miedo a los dientes (odontofobia)",
-        "vYMJTpzMO7aFOthp": "Miedo al fuego (pirofobia)",
-        "Vlbdv1RRiunYTjLC": "Miedo a los teléfonos (telefonofobia)",
-        "oJqsYKHkPJehYQnU": "Miedo a los extraños o a los extranjeros (xenofobia)"
+        "IhNCLYWsFnrMDIbT": {
+          "description": "Miedo a las alturas (acrofobia)"
+        },
+        "1AgswiBL9kddlcK2": {
+          "description": "Miedo a las arañas (aracnofobia)"
+        },
+        "aTXbrtHqrIjuCNsF": {
+          "description": "Miedo a los libros (bibliofobia)"
+        },
+        "UEkOirZG3gpGUDWZ": {
+          "description": "Miedo a los espejos (eisoptrofobia)"
+        },
+        "cU7rmwFjeeAfp2QA": {
+          "description": "Miedo a la sangre (hematofobia)"
+        },
+        "D6lKdGjUZkgFGhVa": {
+          "description": "Miedo a las cosas muertas (necrofobia)"
+        },
+        "zjEFC9JUzWVqRTI5": {
+          "description": "Miedo a los dientes (odontofobia)"
+        },
+        "vYMJTpzMO7aFOthp": {
+          "description": "Miedo al fuego (pirofobia)"
+        },
+        "Vlbdv1RRiunYTjLC": {
+          "description": "Miedo a los teléfonos (telefonofobia)"
+        },
+        "oJqsYKHkPJehYQnU": {
+          "description": "Miedo a los extraños o a los extranjeros (xenofobia)"
+        }
       }
     }
   }
