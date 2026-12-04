@@ -1,5 +1,5 @@
 {
-    "label": "Reference Items",
+    "label": "Objetos de referencia",
     "entries": {
         "0fxnGn8gWfLolOCR": {
             "name": "Ciencias (Cualquiera)",
@@ -14,7 +14,7 @@
             "description": "<div class=\"keeper-information\"><p>Tomar el camino correcto a un destino, ya sea en una ciudad extraña o en la naturaleza salvaje. Leer mapas y juzgar distancias y el terreno.</p></div>"
         },
         "4O7AuHBRtye7jCqI": {
-            "name": "Lengua (Propia)",
+            "name": "Lengua propia",
             "description": "<p><span style=\"font-family: Lusitana\">La lengua materna de un personaje. Elige el idioma que mejor conozca tu investigador, como por ejemplo el español o el inglés. El valor inicial es igual a la puntuación Normal de EDU del personaje.</span></p>"
         },
         "67NZbjxnebF1RrNp": {
@@ -158,7 +158,7 @@
             "description": "<p><span style=\"font-family: Lusitana\">La habilidad de un personaje en el combate cuerpo a cuerpo. Puedes gastar puntos de habilidad para comprar cualquier especialización de habilidad, entre Pelea (incluye cuchillos y garrotes, así como puñetazos y artes marciales), Espada, Hacha, Lanza o Látigo.</span></p>"
         },
         "kkhdc06zFfvjKtOK": {
-            "name": "Lengua (Cualquiera)",
+            "name": "Otras lenguas (Cualquiera)",
             "description": "<p><span style=\"font-family: Lusitana\">Al elegir esta habilidad, se debe especificar y anotar la lengua exacta junto a la habilidad. Un individuo puede conocer un número indefinido de idiomas, pero debe pagar por cada uno de ellos con puntos de habilidad. La habilidad representa las posibilidades que tiene el investigador de entender, hablar, leer y escribir en un idioma distinto al suyo.</span></p>"
         },
         "l8mKn90XahjI2MP8": {

@@ -1,5 +1,9 @@
 {
     "Actor": {
-        "description": "system.biography.personalDescription.value"
+        "description": "system.biography.personalDescription.value",
+        "biography": {
+            "path": "system.biography",
+            "converter": "biografia"
+        }
     }
 }
